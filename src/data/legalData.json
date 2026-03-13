@@ -1,0 +1,194 @@
+{
+  "laws": [
+    {
+      "id": "consumer_protection",
+      "name": "Consumer Protection Act 2019",
+      "category": "consumer",
+      "keywords": ["product", "refund", "defective", "fraud", "service", "ecommerce", "online shopping", "amazon", "flipkart", "warranty", "consumer", "purchase", "bought", "delivery", "damaged"],
+      "rights": [
+        "Right to be protected against unfair trade practices",
+        "Right to seek redressal against defective goods or deficient services",
+        "Right to full refund within 30 days for defective products",
+        "Right to compensation for loss or injury suffered",
+        "Right to file complaint in District Consumer Forum for claims up to ₹1 crore"
+      ],
+      "procedure": [
+        "Step 1: Send written complaint to company demanding refund/replacement within 15 days",
+        "Step 2: If no response, file complaint at consumerhelpline.gov.in or call 1800-11-4000",
+        "Step 3: File case in District Consumer Disputes Redressal Commission",
+        "Step 4: Attend hearing and present your evidence",
+        "Step 5: Commission will pass order for refund + compensation"
+      ],
+      "penalty": "Company can be fined up to ₹10 lakhs and imprisonment up to 2 years",
+      "helpline": "1800-11-4000",
+      "timeLimit": "File complaint within 2 years of issue"
+    },
+    {
+      "id": "tenant_rights",
+      "name": "Rent Control Act & Transfer of Property Act",
+      "category": "tenant",
+      "keywords": ["landlord", "rent", "deposit", "eviction", "tenant", "flat", "house", "accommodation", "security deposit", "lease", "rental", "room", "pg", "paying guest", "notice"],
+      "rights": [
+        "Right to receive security deposit back within 30 days of vacating",
+        "Right to proper written rent agreement",
+        "Right to receive proper eviction notice of minimum 30 days",
+        "Right to basic amenities — water, electricity, maintenance",
+        "Right to receipt for every rent payment",
+        "Protection against illegal eviction without court order"
+      ],
+      "procedure": [
+        "Step 1: Send written legal notice to landlord demanding deposit return within 15 days",
+        "Step 2: If no response, file complaint at Rent Control Tribunal in your city",
+        "Step 3: File case in Civil Court for recovery of deposit with interest",
+        "Step 4: You can also file police complaint for cheating under IPC Section 420",
+        "Step 5: Court will order landlord to return deposit with 18% interest"
+      ],
+      "penalty": "Landlord liable for double the deposit amount as penalty",
+      "helpline": "National Legal Services Authority: 15100",
+      "timeLimit": "File case within 3 years"
+    },
+    {
+      "id": "labor_rights",
+      "name": "Minimum Wages Act 1948 & Payment of Wages Act 1936",
+      "category": "labor",
+      "keywords": ["salary", "wage", "employer", "fired", "terminated", "job", "work", "payment", "dues", "pf", "provident fund", "esic", "overtime", "bonus", "gratuity", "notice period", "wrongful termination"],
+      "rights": [
+        "Right to minimum wages as notified by state government",
+        "Right to salary payment by 7th or 10th of every month",
+        "Right to PF deduction and employer contribution",
+        "Right to 30 days notice or salary in lieu before termination",
+        "Right to gratuity after 5 years of continuous service",
+        "Right to overtime pay at double the regular rate"
+      ],
+      "procedure": [
+        "Step 1: Send written complaint to employer demanding dues within 15 days",
+        "Step 2: File complaint with Labour Commissioner in your district",
+        "Step 3: File complaint with PF office if PF not paid at epfindia.gov.in",
+        "Step 4: Approach Labour Court for wrongful termination",
+        "Step 5: File complaint with Payment of Wages Authority"
+      ],
+      "penalty": "Employer can be fined up to ₹50,000 and imprisonment up to 6 months",
+      "helpline": "Labour Helpline: 14567",
+      "timeLimit": "File complaint within 1 year of violation"
+    },
+    {
+      "id": "gig_worker",
+      "name": "Code on Social Security 2020 & Platform Worker Rights",
+      "category": "gig",
+      "keywords": ["zomato", "swiggy", "ola", "uber", "delivery", "gig", "platform", "deactivated", "account blocked", "freelancer", "app worker", "driver", "rider", "partner"],
+      "rights": [
+        "Right to social security benefits as platform worker",
+        "Right to receive reason for account deactivation",
+        "Right to appeal against unfair deactivation",
+        "Right to minimum earnings protection",
+        "Right to accident insurance coverage",
+        "Right to not be classified as employee to deny benefits"
+      ],
+      "procedure": [
+        "Step 1: Send written email to platform's grievance officer demanding reason for deactivation",
+        "Step 2: File complaint on platform's internal grievance portal",
+        "Step 3: File complaint with Labour Commissioner under Code on Social Security",
+        "Step 4: Approach Consumer Forum if platform violated service terms",
+        "Step 5: File complaint with DPIIT if platform uses unfair trade practices"
+      ],
+      "penalty": "Platform can be fined for violating gig worker rights",
+      "helpline": "Labour Helpline: 14567",
+      "timeLimit": "File complaint within 90 days of deactivation"
+    },
+    {
+      "id": "rti",
+      "name": "Right to Information Act 2005",
+      "category": "rti",
+      "keywords": ["rti", "information", "government", "public authority", "documents", "records", "transparency", "application", "file", "reply", "officer"],
+      "rights": [
+        "Right to access information from any public authority",
+        "Right to receive information within 30 days",
+        "Right to appeal if information denied",
+        "Right to information free of cost for BPL families",
+        "Right to receive information in preferred language"
+      ],
+      "procedure": [
+        "Step 1: Write RTI application addressed to Public Information Officer of concerned department",
+        "Step 2: Pay ₹10 application fee by postal order or cash",
+        "Step 3: Submit application in person or by post or online at rtionline.gov.in",
+        "Step 4: Receive response within 30 days",
+        "Step 5: File First Appeal with Appellate Authority if denied or unsatisfied"
+      ],
+      "penalty": "PIO fined ₹250 per day up to ₹25,000 for delay or denial",
+      "helpline": "RTI Online Portal: rtionline.gov.in",
+      "timeLimit": "File First Appeal within 30 days of receiving reply"
+    },
+    {
+      "id": "women_rights",
+      "name": "POSH Act 2013 & Protection of Women from Domestic Violence Act 2005",
+      "category": "women",
+      "keywords": ["harassment", "women", "posh", "workplace harassment", "domestic violence", "abuse", "husband", "sexual harassment", "dowry", "assault", "stalking", "female"],
+      "rights": [
+        "Right to safe workplace free from sexual harassment",
+        "Right to file complaint with Internal Complaints Committee",
+        "Right to protection from domestic violence",
+        "Right to residence in shared household",
+        "Right to maintenance and compensation",
+        "Right to police protection and restraining order"
+      ],
+      "procedure": [
+        "Step 1: File complaint with Internal Complaints Committee at workplace within 3 months",
+        "Step 2: For domestic violence call police helpline 100 or women helpline 1091",
+        "Step 3: Approach Protection Officer in your district for Domestic Violence case",
+        "Step 4: File Domestic Incident Report with Magistrate Court",
+        "Step 5: Court can issue Protection Order, Residence Order within 3 days"
+      ],
+      "penalty": "Employer fined ₹50,000 for not forming ICC. Abuser can face imprisonment",
+      "helpline": "Women Helpline: 1091 | Police: 100",
+      "timeLimit": "File POSH complaint within 3 months of incident"
+    },
+    {
+      "id": "police_complaint",
+      "name": "Code of Criminal Procedure (CrPC) & IPC",
+      "category": "police",
+      "keywords": ["fir", "police", "complaint", "arrest", "crime", "theft", "fraud", "cheating", "assault", "ipc", "criminal", "stolen", "attacked", "threatened", "blackmail"],
+      "rights": [
+        "Right to file FIR at any police station for cognizable offences",
+        "Right to receive copy of FIR free of cost",
+        "Right to file Zero FIR at any police station regardless of jurisdiction",
+        "Right to approach Magistrate if police refuses to file FIR",
+        "Right to know grounds of arrest",
+        "Right to legal aid if arrested"
+      ],
+      "procedure": [
+        "Step 1: Visit nearest police station and request to file FIR",
+        "Step 2: If police refuses, file complaint with Superintendent of Police",
+        "Step 3: File Zero FIR if incident happened in different jurisdiction",
+        "Step 4: Approach Judicial Magistrate under Section 156(3) CrPC if police inactive",
+        "Step 5: File online complaint at your state police website"
+      ],
+      "penalty": "Police officer refusing to file FIR can face departmental action",
+      "helpline": "Police: 100 | Women: 1091 | Senior Citizen: 14567",
+      "timeLimit": "File FIR as soon as possible, no strict time limit"
+    },
+    {
+      "id": "senior_citizen",
+      "name": "Maintenance and Welfare of Parents and Senior Citizens Act 2007",
+      "category": "senior",
+      "keywords": ["senior citizen", "elderly", "parents", "old age", "pension", "maintenance", "children", "son", "daughter", "property", "abandoned", "neglected"],
+      "rights": [
+        "Right to maintenance from children and relatives",
+        "Right to reclaim property transferred under duress",
+        "Right to protection from abuse and neglect",
+        "Right to free legal aid",
+        "Right to expedited hearing in Maintenance Tribunal",
+        "Right to maintenance up to ₹10,000 per month from children"
+      ],
+      "procedure": [
+        "Step 1: File application with Maintenance Tribunal in your district",
+        "Step 2: Tribunal will issue notice to children within 30 days",
+        "Step 3: Hearing will be completed within 90 days",
+        "Step 4: Tribunal can order monthly maintenance payment",
+        "Step 5: File police complaint for abandonment under Section 24 of the Act"
+      ],
+      "penalty": "Children can face imprisonment up to 3 months for not paying maintenance",
+      "helpline": "Senior Citizen Helpline: 14567",
+      "timeLimit": "No strict time limit"
+    }
+  ]
+}
